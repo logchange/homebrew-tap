@@ -1,19 +1,18 @@
 class Logchange < Formula
   desc "CLI tool for managing and generating CHANGELOG.md"
   homepage "https://github.com/logchange/logchange"
-  version "1.21.0"
   license "Apache-2.0"
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/logchange/logchange/releases/download/#{version}/logchange-linuxx64.zip"
+    url "https://github.com/logchange/logchange/releases/download/1.21.0/logchange-linuxx64.zip"
     sha256 "a24c658d1a4dbc128c9558d4ab3bf87e5e1b83007774272861093b850ad76438"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/logchange/logchange/releases/download/#{version}/logchange-darwinarm64.zip"
+    url "https://github.com/logchange/logchange/releases/download/1.21.0/logchange-darwinarm64.zip"
     sha256 "65ea0bbbc0c46b69e9397e883b841521a65af6da2062704ce914ec884b0ce1da"
   end
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/logchange/logchange/releases/download/#{version}/logchange-darwinx64.zip"
+    url "https://github.com/logchange/logchange/releases/download/1.21.0/logchange-darwinx64.zip"
     sha256 "c4edf672f15e2c53be8b759e9e8299d652fc851d65da2a792e666be553bdd3ba"
   end
 
