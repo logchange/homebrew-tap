@@ -4,16 +4,16 @@ class Logchange < Formula
   license "Apache-2.0"
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/logchange/logchange/releases/download/1.21.0/logchange-linuxx64.zip"
-    sha256 "a24c658d1a4dbc128c9558d4ab3bf87e5e1b83007774272861093b850ad76438"
+    url "https://github.com/logchange/logchange/releases/download/1.21.1/logchange-linuxx64.zip"
+    sha256 "b5de718a99a2e4194797b59885360aac9df06f0d32ce5651f60701f07b85ebc3"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/logchange/logchange/releases/download/1.21.0/logchange-darwinarm64.zip"
-    sha256 "65ea0bbbc0c46b69e9397e883b841521a65af6da2062704ce914ec884b0ce1da"
+    url "https://github.com/logchange/logchange/releases/download/1.21.1/logchange-darwinarm64.zip"
+    sha256 "b81922f99d632b4c2f239734d0a3912169ecb7273065a6ddfcf6206dc506ffd9"
   end
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/logchange/logchange/releases/download/1.21.0/logchange-darwinx64.zip"
-    sha256 "c4edf672f15e2c53be8b759e9e8299d652fc851d65da2a792e666be553bdd3ba"
+    url "https://github.com/logchange/logchange/releases/download/1.21.1/logchange-darwinx64.zip"
+    sha256 "be04f622e6649c53e5d1a8f2cc43cf56fda75c0261b4c011dc674b73e84be567"
   end
 
   def install
